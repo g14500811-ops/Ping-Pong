@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1a1a1a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Arial', sans-serif;
+    color: #fff;
+}
+
+game-wrapper {
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #00ff00;
+    text-shadow: 0 0 10px #00ff00;
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: space-around;
+    width: 800px;
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.score {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.score span:last-child {
+    font-size: 48px;
+    color: #00ff00;
+    text-shadow: 0 0 10px #00ff00;
+}
+
+#gameCanvas {
+    background-color: #000;
+    border: 3px solid #00ff00;
+    display: block;
+    margin: 0 auto;
+    box-shadow: 0 0 20px #00ff00;
+}
+
+.game-info {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #aaa;
+}
+
+.game-info p {
+    margin: 5px 0;
+}
